@@ -9,8 +9,8 @@ public class SmsNotificationService implements NotificationService{
 
     @Override
     public void sendNotification(Employee employee, String message) {
-        System.out.println("Email Sent");
-        System.out.println("To: "+ employee.getName());
+        System.out.println("Sms Sent");
+        System.out.println("To: "+ employee.getPhoneNumber());
         System.out.println("Message: "+message);
     }
 }
