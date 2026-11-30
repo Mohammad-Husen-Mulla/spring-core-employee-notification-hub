@@ -9,8 +9,8 @@ import java.util.List;
 public class EmployeeRepositoryImpl implements EmployeeRepository{
 
     private static final List<Employee> employees = List.of(
-            new Employee(1,"john@gmail.com","john"),
-            new Employee(2,"mike@gmail.com","mike")
+            new Employee(1,"john@gmail.com","john","123456789"),
+            new Employee(2,"mike@gmail.com","mike","12345678")
     );
 
     @Override
