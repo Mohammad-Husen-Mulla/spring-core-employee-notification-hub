@@ -24,6 +24,6 @@ public class EmployeeService {
 
         String message = "Hi %s,%n Welcome to ABC Technology".formatted(employeeName);
 
-        notificationService.sendNotification(message);
+        notificationService.sendNotification(employee,message);
     }
 }
