@@ -5,14 +5,20 @@ public class Employee {
     private int id;
     private String name;
     private String email;
+    private String phoneNumber;
 
     public Employee() {
     }
 
-    public Employee(int id, String email, String name) {
+    public Employee(int id, String email, String name,String phoneNumber) {
         this.id = id;
         this.email = email;
         this.name = name;
+        this.phoneNumber=phoneNumber;
+    }
+
+    public int getId() {
+        return id;
     }
 
     public String getName() {
@@ -31,12 +37,17 @@ public class Employee {
         this.email = email;
     }
 
+    public String getPhoneNumber() {
+        return phoneNumber;
+    }
+
     @Override
     public String toString() {
         return "Employee{" +
                 "id=" + id +
                 ", name='" + name + '\'' +
                 ", email='" + email + '\'' +
+                ", phoneNumber='" + phoneNumber + '\'' +
                 '}';
     }
 }
