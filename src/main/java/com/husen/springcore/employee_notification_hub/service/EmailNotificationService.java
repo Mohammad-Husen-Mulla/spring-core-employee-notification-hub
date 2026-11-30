@@ -12,8 +12,8 @@ public class EmailNotificationService implements NotificationService{
     @Override
     public void sendNotification(Employee employee, String message) {
         System.out.println("Email Sent");
-        String empName = employee.getName();
-        System.out.printf("to: %s%n", empName);
+        String empEmail = employee.getEmail();
+        System.out.printf("to: %s%n", empEmail);
         System.out.printf("message: %s%n",message);
     }
 }
